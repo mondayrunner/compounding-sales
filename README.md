@@ -98,6 +98,7 @@ compounding-sales/
 
 ## The included skills
 
+- **`sales-coach`** — the interactive coach: prepare a call, handle "too expensive" / "send me a proposal" / "let me think about it", price an engagement on value instead of hours, structure three-option proposals. Direct, concrete, allergic to free consulting. It reads your anti-patterns and offer catalog, so the advice is about *your* selling, at *your* prices.
 - **`call-review`** — paste a transcript → saved verbatim → honest review against your anti-patterns → status + pipeline updated → new patterns proposed.
 - **`new-lead`** — scaffolds a dated deal folder with `00-STATUS.md` and adds the pipeline row.
 - **`pipeline-review`** — the weekly sweep: stale ball-holders, leaking commitments, right-side health (is every client's first-impact on track?), and cross-deal pattern mining.
@@ -108,8 +109,13 @@ compounding-sales/
 
 ## Credits
 
-- The honest-review philosophy draws on the **Sandler Selling System** (David Sandler) — upfront contracts, pain before product, "don't spill your candy in the lobby." No proprietary Sandler material is included; buy the book, it's worth it.
+The coach and review skills are original writing, but the thinking stands on shoulders. If this repo helps you, buy these — they're worth it:
+
+- The selling philosophy draws on the **Sandler Selling System** (David Sandler, *You Can't Teach a Kid to Ride a Bike at a Seminar*) — upfront contracts, pain before product, "don't spill your candy in the lobby."
+- The pricing philosophy draws on **Jonathan Stark**'s value-pricing work (*Hourly Billing Is Nuts*, the *Ditching Hourly* podcast) — price the outcome before the work, three options, the why conversation.
 - The bow-tie structure draws on **Winning by Design**'s revenue architecture.
+
+No proprietary material from any of them is included.
 - Built and battle-tested on real deals by [Tim van den Bosch](https://sitelane.nl) — reviewed by the same kind of agent it ships with.
 
 ## License
