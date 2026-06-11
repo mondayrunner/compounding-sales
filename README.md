@@ -66,7 +66,7 @@ compounding-sales/
 ├── clients/                   ← KNOT passed: won deals (each gets a right-side.md)
 ├── lost/                      ← never won (left-side exit)
 ├── churned/                   ← won, then cancelled (right-side failure — study these)
-├── workshops/                 ← event/training reviews that aren't a client deal
+├── events/                    ← lead-gen moments you reviewed: talks, webinars, meetups (a *paid* workshop is a deal → acquisition/)
 ├── partnerships/              ← equity / shareholder constructions (not normal sales)
 └── _example/                  ← one fictional worked example — delete when you start
 ```

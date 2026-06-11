@@ -21,7 +21,10 @@ Top-level folders encode **where on the bow tie** a deal sits. A deal folder mov
 │       └── right-side.md      — REQUIRED: onboarding/first-impact/expansion/renewal
 ├── lost/                      — never won (walked away, no-go, soft-no without commitment)
 ├── churned/                   — won, then cancelled (right-side failure — learn from it)
-├── workshops/                 — event/training reviews that are NOT a client deal
+├── events/                    — lead-gen moments worth reviewing: talks, webinars, meetups you
+│                                gave. NOT for paid workshops — those are deals and live in
+│                                acquisition/ (then clients/). Leads that emerge from an event
+│                                get their own acquisition/ folder; the event review links to them.
 └── partnerships/              — equity/shareholder constructions (not normal sales)
 ```
 
