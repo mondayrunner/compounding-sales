@@ -8,17 +8,18 @@ Any transcript, mail, document, contract, or invoice about a sales moment gets s
 
 ## Folder convention (bow-tie structure)
 
-Top-level folders encode **where on the bow tie** a deal sits. A deal folder moves at most once in its life: at the close.
+Top-level folders encode **where on the bow tie** a deal sits. A deal folder changes side at most once in its life: at the close. Parking a quiet lead, and taking it out again, is not a change of side.
 
 ```
 ├── CLAUDE.md                  — agent manual (stays at root: Claude Code auto-loads it)
 ├── _system/                   — rulebook & reference (changes rarely)
 ├── _pipeline/                 — live trackers (change often)
-├── acquisition/               — LEFT: open leads (target → negotiating) + dormant leads
+├── acquisition/               — LEFT: open leads (target → negotiating)
 │   └── YYYY-MM-DD-[short-id]/
 ├── clients/                   — KNOT PASSED: won, recurring/expanding
 │   └── YYYY-MM-DD-[short-id]/
 │       └── right-side.md      — REQUIRED: onboarding/first-impact/expansion/renewal
+├── parked/                    — LEFT, on pause: open leads nobody has touched for 90 days
 ├── lost/                      — never won (walked away, no-go, soft-no without commitment)
 ├── churned/                   — won, then cancelled (right-side failure — learn from it)
 ├── events/                    — lead-gen moments worth reviewing: talks, webinars, meetups you
@@ -46,10 +47,11 @@ Inside every deal folder, regardless of side:
 
 - **`acquisition/` → `clients/`** when the knot is **fully** closed = all three: contract signed **and** first payment received **and** onboarding call scheduled. Then add `right-side.md` (template in `right-side-playbook.md`).
 - **`acquisition/` → `lost/`** when the deal never closes. Note the reason in `00-STATUS.md`.
-- **`clients/` → `churned/`** when a won client later cancels. Keep it — it's the most instructive data you have.
+- **`clients/` → `churned/`** when a won client later cancels. Work through the offboarding checklist in `right-side-playbook.md` first. Keep the folder — it's the most instructive data you have.
+- **`acquisition/` → `parked/`** when nothing has been written in the folder for 90 days and nobody said no. Same folder name. When the lead comes back to life, move it back to `acquisition/`.
 - Move with `git mv` so history survives.
 
-**Folder = side (changes once, at the close). `_pipeline/pipeline.md` = fine-grained stage (changes often).** Never duplicate.
+**Folder = side (changes once, at the close; `parked/` is a pause). `_pipeline/pipeline.md` = fine-grained stage (changes often).** Never duplicate.
 
 ## `00-STATUS.md` — the always-current top file
 
@@ -74,7 +76,7 @@ For loose mail exchanges and updates without a fixed filename: number from oldes
 
 ## On price questions / "did I commit to X?"
 
-1. Search transcripts first: `grep -ri "<price or promise>" acquisition clients lost churned`.
+1. Search transcripts first: `grep -ri "<price or promise>" acquisition parked clients lost churned`.
 2. Not in a transcript = **not proven verbally promised** (own review notes are indicative, not proof).
 3. Not in a sent mail (`mail.txt`) = **not committed in writing**.
 4. Report back along those three layers (verbal / written / own-note) so the user can pick the right route.
@@ -90,3 +92,4 @@ For loose mail exchanges and updates without a fixed filename: number from oldes
 - API keys, passwords, payment credentials.
 - Bookkeeping receipts (those belong in your accounting flow).
 - Personal notes unrelated to a deal.
+- Live numbers copied from another system: recurring revenue, or whether an invoice is open or paid. Look those up where they live. Write the invoice number and amount, and a payment status only in a dated Log line.

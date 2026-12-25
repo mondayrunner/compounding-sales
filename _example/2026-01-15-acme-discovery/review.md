@@ -25,4 +25,4 @@ Inbound via a former client's referral. Alex (owner) is 18 months into an agency
 
 ## Next action
 
-Confirmation mail by **Fri 17 Jan** (ball: us): paid discovery €750 credited on signing, explicit scope, the partner question, and the December-€5k frame — not the €800 frame.
+Confirmation mail by **Fri 16 Jan** (ball: us): paid discovery €750 credited on signing, explicit scope, the partner question, and the December-€5k frame — not the €800 frame.

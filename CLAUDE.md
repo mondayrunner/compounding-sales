@@ -34,11 +34,14 @@ When you spot the same mistake in **two or more** deals (search past `review.md`
 - After every sales moment: add **one dated entry** to the Log in `_pipeline/pipeline.md`, **5 lines max**. Older detail lives in the deal folder, not the log. Never grow a log entry into an essay — link to the folder instead.
 - Every deal appears in **exactly one** stage table. When its stage changes, move the row; don't duplicate it.
 - A deal is **won** only when the knot is fully closed: contract signed AND first payment received AND onboarding call scheduled. Verbal agreement = still `acquisition/`, marked "verbal yes — confirmation pending."
+- Write absolute dates (`2026-10-01`, never "next week"). A date someone mentions is not an appointment: note who named it and whether it is in the user's calendar.
+- A lead nobody has touched for 90 days moves to `parked/`. Nothing is lost, and the active list stays honest.
 - "Whose move is it" is sacred. Ball with them → don't push, set a check-back date. Ball with the user → the next action goes in today's plan.
 
 ## Money & numbers
 
 - The user's hourly worth is set in `_system/offer-catalog.md`. Free work, barters, and "quick favors" get valued against it in `_pipeline/commitments-backlog.md` — visible bleeding stays small.
+- Numbers that live in your payment or accounting system stay there. Don't write "open", "overdue" or "paid" next to an invoice in a status file: it goes stale without anyone noticing. A dated Log line may say it.
 - Quoted price ≠ agreed price. A price mentioned as a menu ("I usually charge X") is not attached to the deal until it's confirmed for *this* deal, in writing. Flag the gap whenever you see it.
 
 ## Path discipline

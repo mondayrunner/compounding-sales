@@ -2,7 +2,7 @@
 
 This is the **compounding asset** of this repo. Every call review checks each pattern below, by name, against the transcript. When the agent spots the same mistake in two or more deals, it proposes a new entry here; once confirmed, that mistake gets caught on every future call.
 
-It ships with four near-universal patterns. Edit them to match how *you* actually fail — and let the list grow.
+It ships with five near-universal patterns. Edit them to match how *you* actually fail — and let the list grow.
 
 Format per pattern: what it looks like, why you do it, how to check a transcript for it.
 
@@ -41,6 +41,14 @@ Format per pattern: what it looks like, why you do it, how to check a transcript
 **Why it costs you:** a 2-hour brainstorm plus prep plus travel is real money given away — and without a fee the prospect feels no commitment to take the outcome seriously. **Paid discovery is a sales instrument, not just revenue**: it binds the client to the engagement.
 
 **How to check:** any session proposed without a fee → ask: "is this scope-confirmation on a signed deal, or still part of the sales process? If the latter: paid discovery or drop it."
+
+## 5. Bending the price to the prospect's anchor
+
+**Pattern:** the prospect has your cheapest tier in mind, while the scope they describe needs a higher one. You move the price toward their number instead of naming the gap.
+
+**Why you do it:** naming the gap feels like risking the deal. But you end up delivering the bigger scope at the smaller price, every month.
+
+**How to check:** put the requested scope next to `offer-catalog.md`. If it doesn't fit the tier that was mentioned, the answer is to name the scope and let them choose: less scope, a higher tier, or "then we're not the right partner." Never the price.
 
 ---
 

@@ -9,7 +9,7 @@ description: >
 
 # New lead
 
-1. **Check it's actually new:** grep `acquisition/ clients/ lost/ churned/` for the name. Existing folder → update that one instead (rule: never create a duplicate).
+1. **Check it's actually new:** grep `acquisition/ parked/ clients/ lost/ churned/` for the name. Existing folder → update that one instead; if it is in `parked/`, move it back to `acquisition/` (rule: never create a duplicate).
 2. **Create** `acquisition/YYYY-MM-DD-[short-id]/` with today's date. Short-id is readable and specific: `acme-webshop-rebuild`, not `acme`.
 3. **Write `00-STATUS.md`:**
    - State: 1–2 sentences — who they are, what they want, how they arrived (referral? inbound? event?).

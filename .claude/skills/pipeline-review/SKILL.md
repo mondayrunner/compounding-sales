@@ -18,6 +18,7 @@ For every active deal: who holds the ball, and since when?
 - **Ball with user + older than 3 days** → top of the report. These are self-inflicted losses; list the concrete action each one needs today.
 - **Ball with them + past the check-back date** → decide per deal: one friction-free nudge, or close the file. A "maybe" dragging past two check-backs is a soft no — say so. Closing a file is a win for the pipeline, not a failure.
 - **Status file last-updated > 14 days** on an active deal → flag as untracked, ask what happened.
+- **Nothing written in the folder for 90 days** → propose moving it to `parked/`. If they said no, it goes to `lost/` instead.
 
 ## 2. The knot check
 
@@ -30,6 +31,7 @@ For every client in `clients/`:
 - Is `right-side.md` present and filled in? (Missing = create it now.)
 - Is the first-impact target date set, and is it on track? Past due → recovery mode, name it.
 - Are check-ins calendar-blocked? Any churn risk flags (silence, late payment, key person gone)?
+- Any folder in `churned/` whose offboarding checklist (`_system/right-side-playbook.md`) isn't finished?
 - Any client past first impact without an expansion conversation → that's the easiest revenue in the whole report; suggest the opener.
 
 ## 4. The leak

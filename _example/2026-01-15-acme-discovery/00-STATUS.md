@@ -4,6 +4,6 @@
 
 **Ball with:** us.
 
-**Next action:** confirmation mail by Fri 17 Jan — paid discovery (€750, credited on signing) + explicit price + ask them to bring their top-3 change requests. No free "second look" session.
+**Next action:** confirmation mail by Fri 16 Jan — paid discovery (€750, credited on signing) + explicit price + ask them to bring their top-3 change requests. No free "second look" session.
 
 **Last updated:** 2026-01-15
