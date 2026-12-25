@@ -37,14 +37,14 @@ claude
 
 # 3. Fill in your context (the agent will walk you through it)
 #    - _system/offer-catalog.md     → your actual packages and prices
-#    - _system/anti-patterns.md    → starts with 4 universal ones; yours get added over time
+#    - _system/anti-patterns.md    → starts with 5 universal ones; yours get added over time
 #    - _system/free-advice-policy.md → your rules for friends & warm intros
 
 # 4. After your next sales call, paste the transcript and say:
 #    "review this call"
 ```
 
-The included skills (`.claude/skills/`) make `review this call`, `new lead`, and `pipeline review` first-class commands in Claude Code. With other agents, the conventions in `CLAUDE.md` + `_system/INSTRUCTIONS.md` do the same job.
+The included skills (`.claude/skills/`) make `review this call`, `new lead`, and `pipeline review` first-class commands in Claude Code. Other agents start at `AGENTS.md`, which points to the same manual and procedures.
 
 ## The structure — folders are the bow tie
 
@@ -53,6 +53,7 @@ Deals are organized by **bow-tie position** (the [Winning by Design](https://win
 ```
 compounding-sales/
 ├── CLAUDE.md                  ← agent operating manual (loaded automatically by Claude Code)
+├── AGENTS.md                  ← points other agents (Cursor, Codex) to the same manual
 ├── _system/                   ← your rulebook (changes rarely)
 │   ├── INSTRUCTIONS.md        ← folder conventions, file types, the knot rule
 │   ├── anti-patterns.md       ← YOUR recurring selling mistakes — the compounding asset
@@ -64,6 +65,7 @@ compounding-sales/
 │   └── commitments-backlog.md ← free/barter promises you're still bleeding time on
 ├── acquisition/               ← LEFT side: open leads, one dated folder per deal
 ├── clients/                   ← KNOT passed: won deals (each gets a right-side.md)
+├── parked/                    ← open leads that went quiet for 90 days (move back any time)
 ├── lost/                      ← never won (left-side exit)
 ├── churned/                   ← won, then cancelled (right-side failure — study these)
 ├── events/                    ← lead-gen moments you reviewed: talks, webinars, meetups (a *paid* workshop is a deal → acquisition/)
@@ -71,7 +73,7 @@ compounding-sales/
 └── _example/                  ← one fictional worked example — delete when you start
 ```
 
-**The rule that keeps it sane:** a deal folder moves **at most once** in its life (at the close: `acquisition/` → `clients/` or → `lost/`). Fine-grained stage lives in `_pipeline/pipeline.md`. Folder = side, pipeline = stage. Never duplicate.
+**The rule that keeps it sane:** a deal folder changes side **at most once** in its life (at the close: `acquisition/` → `clients/` or → `lost/`). Fine-grained stage lives in `_pipeline/pipeline.md`. Folder = side, pipeline = stage. Never duplicate.
 
 **The knot rule:** a deal is only *won* when all three are true — contract signed **and** first payment received **and** onboarding call scheduled. Two out of three is still `acquisition/`.
 

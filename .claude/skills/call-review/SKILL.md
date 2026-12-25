@@ -13,7 +13,7 @@ A transcript arrived. Run this sequence in order; the order is the method.
 
 ## 1. Save first
 
-- Identify the counterparty. Grep `acquisition/ clients/ lost/ churned/` for their name.
+- Identify the counterparty. Grep `acquisition/ parked/ clients/ lost/ churned/` for their name.
 - Existing deal → save into that folder. New → create `acquisition/YYYY-MM-DD-[short-id]/` (today's date).
 - Write `transcript.md`: the raw text, verbatim, 1:1. Add only a small header (date, counterparty, context, source). **Never edit, summarize, or clean up the transcript itself** — it's evidence.
 
